@@ -1,0 +1,5 @@
+payload:
+  # Home LAN & WireGuard
+  - IP-CIDR,192.168.11.0/24,no-resolve
+  - IP-CIDR,10.66.66.0/24,no-resolve
+  - DOMAIN-SUFFIX,lan
