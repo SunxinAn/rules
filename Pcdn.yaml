@@ -1,17 +1,63 @@
 payload:
-  # Bilibili PCDN / Maoer FM
+  # ============================================================================
+  # Bilibili PCDN / MCDN & 猫耳 FM
+  # ============================================================================
+  - '+.pcdn.biliapi.net'
+  - '+.mcdn.bilivideo.cn'
+  - '+.mcdn.bilivideo.com'
+  - '+.mcdn.bilivideo.net'
+  - '+.ppio.bilivideo.com'
+  - '+.szbdyd.com'
+  - '+.mountaintoys.cn'
   - '+.solseedr.cn'
   - '+.solseed.cn'
-  
-  # Pai Ou Cloud PCDN
+
+  # ============================================================================
+  # 腾讯视频 / QQ 系 P2P 偷跑上行（精准子域，不影响正常播放与聊天）
+  # ============================================================================
+  - '+.hcdn.video.qq.com'
+  - '+.p2p.qq.com'
+  - '+.p2ptun.qq.com'
+  - '+.p2pupdate.gamedl.qq.com'
+  - '+.p2pupgrade.gamedl.qq.com'
+  - '+.musicps.p2p.qq.com'
+
+  # ============================================================================
+  # 爱奇艺 HCDN / P2P（精准子域，不影响正常点播）
+  # ============================================================================
+  - '+.tpa-hcdn.iqiyi.com'
+  - '+.p2p.iqiyi.com'
+  - '+.p2p-live.iqiyi.com'
+
+  # ============================================================================
+  # 字节跳动 / 抖音系 PCDN（保守精准，不影响正常刷视频/直播）
+  # ============================================================================
+  - '+.hypercachenode.com'
+
+  # ============================================================================
+  # 主流第三方 PCDN 服务商（网心云 / 星域云 / 白山云 / 云帆等）
+  # ============================================================================
+  - '+.xycdn.com'
+  - '+.onethingpcs.com'
+  - '+.p2cdn.com'
+  - '+.bsccdn.net'
+  - '+.yfcdn.net'
+  - '+.pkoplink.com'
+  - '+.saxysec.com'
+  - '+.uhabo.com'
+  - '+.kuiniuca.com'
+
+  # ============================================================================
+  # 派欧云（PPIO）PCDN 分发域（已剔除 ppinfra.com / ppio.cloud / paigpu.com 防误杀 AI 算力云）
+  # ============================================================================
   - '+.ppgslb.cn'
+  - '+.ppgslb.com'
   - '+.eeeam.com'
   - '+.pocedsgslb.com'
   - '+.paigod.work'
   - '+.scwl.cn'
   - '+.paisine.com'
   - '+.pplabs.com'
-  - '+.ppgslb.com'
   - '+.ppio.com'
   - '+.ppio.cn'
   - '+.ppos.com'
@@ -21,7 +67,6 @@ payload:
   - '+.demoforge.site'
   - '+.ppiocloud.site'
   - '+.ppio.online'
-  - '+.ppinfra.com'
   - '+.ppiocdn.com'
   - '+.ppiocdn.cn'
   - '+.nexusedgeio.com'
@@ -29,22 +74,34 @@ payload:
   - '+.pyedsgslb.com'
   - '+.ppio.work'
   - '+.thefirstchain.com'
-  - '+.paigpu.com'
   - '+.gncrr.live'
-  - '+.ppio.cloud'
   - '+.scsd.cn'
   - '+.xyxyzz.com'
   - '+.ppio.net.cn'
 
-  # Bilibili PCDN
-  - '+.pcdn.biliapi.net'
-  - '+.mcdn.bilivideo.cn'
-  - '+.mcdn.bilivideo.com'
-  - '+.ppio.bilivideo.com'
-  - '+.szbdyd.com'
-  - '+.mountaintoys.cn'
+  # ============================================================================
+  # 甄选云（ZhenXuanYun）及其他 PCDN 厂商
+  # ============================================================================
+  - '+.zhenxyun.cn'
+  - '+.zhenxcloud.cn'
+  - '+.zhenidc.cn'
+  - '+.zxycdn.cn'
+  - '+.zhenxuanidc.cn'
+  - '+.zhenxuancdn.cn'
+  - '+.zhenxuancloud.com'
+  - '+.smogfly.com'
+  - '+.smogfly.cn'
+  - '+.smogfly.net'
+  - '+.wuchuyun.com'
+  - '+.wuchuyun.cn'
+  - '+.wuchuyun.net'
+  - '+.wuchucloud.com'
+  - '+.wuchucloud.cn'
+  - '+.wuchucloud.net'
 
-  # PCDN suspicious domains
+  # ============================================================================
+  # 历史混淆 PCDN 域名保留（字典树匹配零开销，防冷门节点复用）
+  # ============================================================================
   - '+.abcdefgaijkl.com'
   - '+.wiebaijitamo.com'
   - '+.abcdegghijkl.com'
@@ -72,28 +129,3 @@ payload:
   - '+.roongeimahwo.com'
   - '+.kaiwaijaicai.com'
   - '+.ourdvsss.com'
-
-  # Bilibili Telemetry
-  - 'data.bilibili.com'
-  - 'dataflow.biliapi.com'
-  - 'cm.bilibili.com'
-
-  # Bilibili PCDN - ZhenXuanYun
-  - '+.zhenxyun.cn'
-  - '+.zhenxcloud.cn'
-  - '+.zhenidc.cn'
-  - '+.zxycdn.cn'
-  - '+.zhenxuanidc.cn'
-  - '+.zhenxuancdn.cn'
-  - '+.zhenxuancloud.com'
-
-  # PCDN Vendors (Expanded from Keywords)
-  - '+.smogfly.com'
-  - '+.smogfly.cn'
-  - '+.smogfly.net'
-  - '+.wuchuyun.com'
-  - '+.wuchuyun.cn'
-  - '+.wuchuyun.net'
-  - '+.wuchucloud.com'
-  - '+.wuchucloud.cn'
-  - '+.wuchucloud.net'
