@@ -26,10 +26,15 @@ payload:
     - +.speedtestcustom.com
     - +.webtest.net
     - +.ookla-speedtest-central.hgconair.hgc.com.hk
-    # googleplay
-    - +.googleapis.cn
+    # google-cn
     - +.xn--ngstr-lra8j.com
-    - +.connectivitycheck.gstatic.com
+    - +.google.cn
+    - +.googleapis.cn
+    - +.gstatic.cn
+    - dl.google.com
+    - connectivitycheck.gstatic.com
+    - time.android.com
+    - time.google.com
     # Steam
     - +.steamserver.net
     - +.steamusercontent.com
