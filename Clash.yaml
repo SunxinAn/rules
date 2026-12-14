@@ -130,7 +130,7 @@ rule-providers:
   # Personal
   Pcdn: {<<: *domain-yaml, url: "https://raw.githubusercontent.com/SunxinAn/rules/refs/heads/main/Pcdn.yaml"}
   Direct: {<<: *domain-yaml, url: "https://raw.githubusercontent.com/SunxinAn/rules/refs/heads/main/Direct.yaml"}
-  Proxy: {<<: *domain-yaml, url: "https://raw.githubusercontent.com/SunxinAn/rules/refs/heads/main/Proxy.yaml"}
+  Proxy: {type: http, interval: 86400, behavior: classical, format: yaml, url: "https://raw.githubusercontent.com/SunxinAn/rules/refs/heads/main/Proxy.yaml"}
   Emby: {<<: *domain-yaml, url: "https://raw.githubusercontent.com/SunxinAn/rules/refs/heads/main/Emby.yaml"}
   # Direct
   apple-cn: { <<: *domain-mrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.mrs" }
