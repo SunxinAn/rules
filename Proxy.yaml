@@ -1,10 +1,14 @@
 payload:
-    # iptv
-    - +.live.ottiptv.cc
-    - +.cdnlab.live
-    # av
-    - +.jable.tv
-    - +.mushroomtrack.com
-    # app
-    - +.huarun.win
-    - +.clash.md
+  # iptv
+  - DOMAIN-SUFFIX,live.ottiptv.cc
+  - DOMAIN-SUFFIX,cdnlab.live
+  # av
+  - DOMAIN-SUFFIX,jable.tv
+  - DOMAIN-SUFFIX,mushroomtrack.com
+  # app
+  - DOMAIN-SUFFIX,huarun.win
+  - DOMAIN-SUFFIX,clash.md
+  # WebRTC STUN
+  - DOMAIN-REGEX,(^|\.)stun[0-9]*\.
+  - AND,((NETWORK,UDP),(DST-PORT,3478))
+  - AND,((NETWORK,UDP),(DST-PORT,19302))
