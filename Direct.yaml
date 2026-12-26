@@ -62,7 +62,7 @@ payload:
     - +.download4.epicgames.com
     - +.epicgames-download1.akamaized.net
     - +.fastly-download.epicgames.com
-    - +.cloudflare.epicgamescdn.com
+    - +.epicgamescdn.com
     - +.egdownload.fastly-edge.com
     # UHD
     - www.uhdnow.com
