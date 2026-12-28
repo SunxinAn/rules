@@ -3,14 +3,12 @@ payload:
   # Bilibili PCDN / MCDN & 猫耳 FM
   # ============================================================================
   - '+.pcdn.biliapi.net'
-  - '+.mcdn.bilivideo.cn'
   - '+.mcdn.bilivideo.com'
   - '+.mcdn.bilivideo.net'
   - '+.ppio.bilivideo.com'
   - 'upos-sz-302ppio.bilivideo.com'
   - 'httpdns.bilivideo.com'
   - '+.szbdyd.com'
-  - '+.mountaintoys.cn'
   - '+.solseedr.cn'
   - '+.solseed.cn'
 
